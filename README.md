@@ -27,7 +27,7 @@ It supports role-based access for:
 ## Setup Instructions
 
 ```bash
-git clone https://github.com/Shreyas7799/skillbridge-api
+git clone https://github.com/Shreyas7799/skillbridge-api.git
 cd skillbridge-api
 pip install -r requirements.txt
 uvicorn src.main:app --reload
